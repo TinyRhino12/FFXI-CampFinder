@@ -1,2 +1,60 @@
-# FFXI-CampFinder
+Campfinder 2.2
+> Early release, built for my own play on XI Forever Offline. Bug reports welcome.
 Stop guessing where to level. Campfinder shows you what's around you, where those mobs gather and how close your training page is to paying out. It's built for XI Forever Offline (75 era) on Ashita v4, by TinyRhino.
+Install
+Download `campfinder-2.2.zip` from the Releases section of this page.
+Put the `campfinder` folder into Ashita's `addons` folder.
+In game, type `/addon load campfinder`.
+On-screen widget
+Zone and map square: see where you are, such as `Valkurm Dunes (H-8)`, matching the in-game map.
+Nearby: live mobs in view, closest first, with level, count, distance and direction. Aggressive ones show in red.
+Full zone list: switch to every mob in the zone whenever you want to plan.
+Page tracker: your Field Manual or Grounds Tome kills and the EXP reward, updated as you fight.
+Page target finder: under each unfinished mob, it points to one in sight, from a recent widescan, or in the nearest spawn area.
+Dense spots: up to three places where mobs cluster, matched to your level or your page.
+Live spot counts: get close and see what's up, what isn't in view and when a spot is `CLEAR`.
+Aggro warnings: a heads-up when high-level aggressive mobs spawn beside a spot.
+Directions: compass heading plus `ahead`, `left` or `behind`.
+Camp window (`/cf`)
+400+ camp entries gathered from player guides, including the Phoenix route.
+Follows your level, or set your own range.
+Best-first ranking, so the stronger options are at the top.
+Search by zone or mob.
+Filters: favorites, solo spots, and hiding camps that need CoP, Sky or key access.
+EXP estimates per kill, adjusted to your launcher multiplier.
+Party check: warns you when a higher-level member is lowering your EXP.
+Best spawn areas: zones ranked for your level using the server's own spawn data.
+Training pages: every page for the zone, with level range, targets and reward, plus one-click tracking.
+Tips on EXP caps, party splits and common mistakes.
+My camps
+Save the spot you're standing on with your own name.
+Find your way back with distance and direction.
+Track real results: kills logged, and EXP per hour after ten minutes of camping.
+Make it yours
+Any installed font, with adjustable size
+Text, title and background colors, with opacity
+Collapsible sections and a choice of how many mobs to list
+Left, right or automatic alignment
+Lock it in place, or bring it back to the middle with `/cf center`
+Commands
+Command	Does
+`/cf`	Open or close the camp window
+`/cf 20 30`	Show camps for levels 20 to 30
+`/cf auto`	Follow your level again
+`/cf widget`	Show or hide the widget
+`/cf center`	Recenter the widget
+`/cf save <name>`	Save your current camp
+`/cf rate 7`	Set your EXP multiplier
+`/cf pos`	Show your position and map square
+`/cf help`	List all commands
+Good to know
+Mob levels and spawns come from the XI Forever Offline server files.
+The addon only reads from the game. It sends no commands to the server and changes none of its files.
+Dense spots are averages of spawn areas. They ignore walls and leave out night, weather and lottery spawns.
+Widescan is optional.
+Credits
+Mob data: XI Forever Offline server (GPL-3.0)
+Camp listings: Gamer Escape, HorizonXI and Phoenix XI player guides
+Text rendering: gdifonts by ThornyFFXI (MIT)
+Widget style inspired by trainmon by onimitch
+Map square method based on the boussole map addon by Lucimakis
