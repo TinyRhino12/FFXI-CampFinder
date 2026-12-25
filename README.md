@@ -7,8 +7,6 @@
 <img width="492" height="541" alt="image" src="https://github.com/user-attachments/assets/13fefd86-ec9c-4841-9505-7a03455c5c8f" />
 <img width="777" height="651" alt="image" src="https://github.com/user-attachments/assets/d5b1de58-516d-4b55-b885-352ae7ebc993" /> <img width="778" height="703" alt="image" src="https://github.com/user-attachments/assets/718867ef-b945-45de-b238-e98d34808156" />
 
-
-
 ## Install
 1. Download `campfinder-2.2.zip` from the Releases section of this page.
 2. Put the `campfinder` folder into Ashita's `addons` folder.
