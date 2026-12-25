@@ -3,9 +3,9 @@
 > Early release, built for my own play on XI Forever Offline. Bug reports welcome.
 
 **Stop guessing where to level.** Campfinder shows you what's around you, where those mobs gather and how close your training page is to paying out. It's built for XI Forever Offline (75 era) on Ashita v4, by TinyRhino.
-
-<img width="492" height="541" alt="image" src="https://github.com/user-attachments/assets/13fefd86-ec9c-4841-9505-7a03455c5c8f" />
-<img width="777" height="651" alt="image" src="https://github.com/user-attachments/assets/d5b1de58-516d-4b55-b885-352ae7ebc993" /> <img width="778" height="703" alt="image" src="https://github.com/user-attachments/assets/718867ef-b945-45de-b238-e98d34808156" />
+<img width="495" height="663" alt="image" src="https://github.com/user-attachments/assets/624c7004-e3e0-458e-ab71-8b6b8973238f" />
+<img width="866" height="987" alt="image" src="https://github.com/user-attachments/assets/5ad39314-3d5e-4568-a9a2-4dbe1c79e7e8" />
+<img width="873" height="986" alt="image" src="https://github.com/user-attachments/assets/281a4c46-d619-43cf-b3f8-bb7d85404036" />
 
 ## Install
 1. Download `campfinder-2.3.zip` from the Releases section of this page.
