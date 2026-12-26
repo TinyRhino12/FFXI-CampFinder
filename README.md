@@ -1,14 +1,14 @@
-# Campfinder 2.3
+# Campfinder 2.4
 
 > Early release, built for my own play on XI Forever Offline. Bug reports welcome.
 
 **Stop guessing where to level.** Campfinder shows you what's around you, where those mobs gather and how close your training page is to paying out. It's built for XI Forever Offline (75 era) on Ashita v4, by TinyRhino.
 <img width="495" height="663" alt="image" src="https://github.com/user-attachments/assets/624c7004-e3e0-458e-ab71-8b6b8973238f" />
-<img width="866" height="987" alt="image" src="https://github.com/user-attachments/assets/5ad39314-3d5e-4568-a9a2-4dbe1c79e7e8" />
-<img width="873" height="986" alt="image" src="https://github.com/user-attachments/assets/281a4c46-d619-43cf-b3f8-bb7d85404036" />
+<img width="870" height="849" alt="image" src="https://github.com/user-attachments/assets/ced788d9-3b97-4364-9703-1a7afac0ec0e" />
+<img width="862" height="975" alt="image" src="https://github.com/user-attachments/assets/f8a738ac-d319-44ec-a857-aa8c9aacc81b" />
 
 ## Install
-1. Download `campfinder-2.3.zip` from the Releases section of this page.
+1. Download `campfinder-2.4.zip` from the Releases section of this page.
 2. Put the `campfinder` folder into Ashita's `addons` folder.
 3. In game, type `/addon load campfinder`.
 
@@ -27,6 +27,13 @@ Updating? Unload the addon, replace the `campfinder` folder and load it again. S
 - **NM alert:** a line at the top when a notorious monster is in sight.
 - **NMs in this zone:** level, how it appears, and where its spawn area is.
 - **Floor aware:** mobs above or below you are labelled.
+
+## Surprise me (`/cf go`)
+- **One button, one camp:** a random dense spot for your level, with zone, mobs, EXP and map position.
+- **Show me another** until one looks good.
+- **Picks carefully:** skips spots with high-level aggro nearby and, unless you allow them, zones that need access.
+- **Favors new places:** zones you haven't camped come up more often. A zone counts after 10 kills there or a saved camp.
+- **Take me there** keeps the pick on your widget until you arrive.
 
 ## Camp window (`/cf`)
 - **450+ camp entries** gathered from player guides, including the Phoenix route and Jaymz's list.
@@ -58,6 +65,7 @@ Updating? Unload the addon, replace the `campfinder` folder and load it again. S
 |---|---|
 | `/cf` | Open or close the camp window |
 | `/cf 20 30` | Show camps for levels 20 to 30 |
+| `/cf go` | Pick a random camp for your level |
 | `/cf auto` | Follow your level again |
 | `/cf widget` | Show or hide the widget |
 | `/cf center` | Recenter the widget |
