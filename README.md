@@ -1,14 +1,15 @@
-# Campfinder 2.4
+# Campfinder 2.5
 
 > Early release, built for my own play on XI Forever Offline. Bug reports welcome.
 
 **Stop guessing where to level.** Campfinder shows you what's around you, where those mobs gather and how close your training page is to paying out. It's built for XI Forever Offline (75 era) on Ashita v4, by TinyRhino.
-<img width="495" height="663" alt="image" src="https://github.com/user-attachments/assets/624c7004-e3e0-458e-ab71-8b6b8973238f" />
-<img width="870" height="849" alt="image" src="https://github.com/user-attachments/assets/ced788d9-3b97-4364-9703-1a7afac0ec0e" />
-<img width="862" height="975" alt="image" src="https://github.com/user-attachments/assets/f8a738ac-d319-44ec-a857-aa8c9aacc81b" />
+
+<img width="414" height="682" alt="image" src="https://github.com/user-attachments/assets/ee522d6f-ff54-44bc-b288-d27864973897" />
+<img width="857" height="538" alt="image" src="https://github.com/user-attachments/assets/68cd12e0-f54e-4929-bb8d-23abebccf8a5" />
+<img width="871" height="988" alt="image" src="https://github.com/user-attachments/assets/160af2e8-040b-4cd2-a368-341b777c42b3" />
 
 ## Install
-1. Download `campfinder-2.4.zip` from the Releases section of this page.
+1. Download `campfinder-2.5.zip` from the Releases section of this page.
 2. Put the `campfinder` folder into Ashita's `addons` folder.
 3. In game, type `/addon load campfinder`.
 
@@ -36,7 +37,7 @@ Updating? Unload the addon, replace the `campfinder` folder and load it again. S
 - **Take me there** keeps the pick on your widget until you arrive.
 
 ## Camp window (`/cf`)
-- **450+ camp entries** gathered from player guides, including the Phoenix route and Jaymz's list.
+- **700+ camp entries** gathered from player guides, including the Phoenix route and Jaymz's list.
 - **Notorious monsters:** 298 NMs across 95 zones, searchable by name or zone.
 - **Follows your level**, or set your own range.
 - **Best-first ranking**, so the stronger options are at the top.
@@ -45,7 +46,7 @@ Updating? Unload the addon, replace the `campfinder` folder and load it again. S
 - **EXP estimates** per kill, adjusted to your launcher multiplier.
 - **Party check:** warns you when a higher-level member is lowering your EXP.
 - **Best spawn areas:** zones ranked for your level using the server's own spawn data.
-- **Training pages:** every page for the zone, with level range, targets and reward, plus one-click tracking.
+- **Training pages:** every page for the zone, with level range, every mob that counts and reward, plus one-click tracking.
 - **Tips** on EXP caps, party splits and common mistakes.
 
 ## My camps
@@ -56,6 +57,7 @@ Updating? Unload the addon, replace the `campfinder` folder and load it again. S
 ## Make it yours
 - Any installed font, with adjustable size
 - Text, title and background colors, with opacity
+- Set the widget's width and long lines wrap (Settings, or `/cf width 300`)
 - Collapsible sections and a choice of how many mobs to list
 - Left, right or automatic alignment
 - Lock it in place, or bring it back to the middle with `/cf center`
@@ -68,6 +70,7 @@ Updating? Unload the addon, replace the `campfinder` folder and load it again. S
 | `/cf go` | Pick a random camp for your level |
 | `/cf auto` | Follow your level again |
 | `/cf widget` | Show or hide the widget |
+| `/cf width 300` | Wrap widget text (0 = off) |
 | `/cf center` | Recenter the widget |
 | `/cf nm` | List the NMs in your zone |
 | `/cf save <name>` | Save your current camp |
@@ -85,6 +88,7 @@ Updating? Unload the addon, replace the `campfinder` folder and load it again. S
 ## Credits
 - Mob data: XI Forever Offline server (GPL-3.0)
 - Camp listings: Gamer Escape, HorizonXI and Phoenix XI player guides
+- Dragus: camp list, checked against the server data
 - Jaymz: leveling camp list (made for CatsEyeXI) and the report of the dungeon floor bug
 - Text rendering: gdifonts by ThornyFFXI (MIT)
 - Widget style inspired by trainmon by onimitch
